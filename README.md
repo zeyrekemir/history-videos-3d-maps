@@ -1,10 +1,8 @@
-# Warborn Atlas: automatisierte Videoproduktion
+# Geschichtsvideos mit 3D-Karten: automatisierte Videoproduktion
 
 Python-Projekt, das aus Text und Geodaten fertige Geschichtsvideos in 4K erzeugt: animierte 3D-Karten, Schlachtpläne, Sprachausgabe, Schnitt und Vorschaubilder.
 
-Eigenes Projekt von Mehmet Emir Zeyrek für den YouTube-Kanal [Warborn Atlas](https://www.youtube.com/@WarbornAtlas). Dieses Repository zeigt das Projekt; der Quellcode ist nicht öffentlich.
-
-**Ergebnis ansehen:** [Die Geschichte des Osmanischen Reichs, 40 Minuten](https://youtu.be/CbbwWonJ1hE)
+Eigenes Projekt von Mehmet Emir Zeyrek für einen eigenen YouTube-Kanal. Dieses Repository zeigt das Projekt; der Quellcode ist nicht öffentlich.
 
 ![3D-Karte des Osmanischen Reichs im Jahr 1683](bilder/karte.jpg)
 
