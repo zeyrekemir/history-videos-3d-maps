@@ -30,6 +30,14 @@ flowchart LR
 |---|---|---|
 | ![Schlacht bei Mohács, 1526](bilder/schlacht.jpg) | ![Belagerung von Konstantinopel, 1453](bilder/3d-szene.jpg) | ![Verluste in der Schlacht von Ridaniya](bilder/infografik.jpg) |
 
+## Bauwerke und Schlachten in 3D
+
+| | |
+|---|---|
+| ![Topkapı-Palast, Istanbul 1557](bilder/topkapi.jpg) | ![Süleymaniye-Moschee, Istanbul 1557](bilder/sueleymaniye.jpg) |
+| ![Hagia Sophia](bilder/hagia-sophia.jpg) | ![Selimiye-Moschee, Edirne](bilder/selimiye.jpg) |
+| ![Belagerung von Konstantinopel, 1453](bilder/belagerung.jpg) | ![Schlacht bei Cannae](bilder/cannae.jpg) |
+
 ## Technik
 
 Python (NumPy, SciPy, Pillow), Blender, FFmpeg, Google Cloud Text-to-Speech, Whisper zur Tonprüfung.
