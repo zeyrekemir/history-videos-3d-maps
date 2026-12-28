@@ -1,50 +1,50 @@
-# Geschichtsvideos mit 3D-Karten: automatisierte Videoproduktion
+# History videos with 3D maps: automated video production
 
-Python-Projekt, das aus Text und Geodaten fertige Geschichtsvideos in 4K erzeugt: animierte 3D-Karten, Schlachtpläne, Sprachausgabe, Schnitt und Vorschaubilder.
+Python project that turns text and geodata into finished history videos in 4K: animated 3D maps, battle plans, speech output, editing and thumbnails.
 
-Eigenes Projekt von Mehmet Emir Zeyrek für einen eigenen YouTube-Kanal. Dieses Repository zeigt das Projekt; der Quellcode ist nicht öffentlich.
+Personal project by Mehmet Emir Zeyrek for his own YouTube channel. This repository presents the project; the source code is not public.
 
-![3D-Karte des Osmanischen Reichs im Jahr 1683](bilder/karte.jpg)
+![3D map of the Ottoman Empire in 1683](bilder/karte.jpg)
 
-## Ablauf
+## How it works
 
 ```mermaid
 flowchart LR
-  T[Text] --> S[Sprachausgabe EN und TR]
-  G[Geodaten] --> K[3D-Karten und Szenen]
-  S --> V[Schnitt und Ton]
+  T[Text] --> S[Speech output EN and TR]
+  G[Geodata] --> K[3D maps and scenes]
+  S --> V[Editing and sound]
   K --> V
-  V --> E[4K-Video]
-  M[Textdatei mit 30 Sprachen] --> P[Vorschaubilder, Titel, Beschreibungen]
+  V --> E[4K video]
+  M[Text file with 30 languages] --> P[Thumbnails, titles, descriptions]
 ```
 
-- **Karten:** Gelände aus Höhendaten, Grenzen und Routen je Jahr, langsame Kamerafahrt
-- **Schlachtpläne:** Truppen bewegen sich auf der Karte, passend zum gesprochenen Text
-- **Sprache:** mehrere Aufnahmen je Absatz, automatischer Vergleich mit dem Text, Auswahl der besten
-- **Sprachen:** Vorschaubilder und Texte für 30 Sprachen, auch von rechts nach links
-- **Prüfung:** Messung von Flackern, Lautstärke und Laufzeit vor der Veröffentlichung
+- **Maps:** terrain from elevation data, borders and routes for each year, slow camera moves
+- **Battle plans:** troops move on the map in time with the narration
+- **Voice:** several takes per paragraph, automatic comparison with the text, the best one is chosen
+- **Languages:** thumbnails and texts for 30 languages, including right-to-left scripts
+- **Checks:** flicker, loudness and running time are measured before publishing
 
-| Schlachtplan | 3D-Szene | Infografik |
+| Battle plan | 3D scene | Infographic |
 |---|---|---|
-| ![Schlacht bei Mohács, 1526](bilder/schlacht.jpg) | ![Belagerung von Konstantinopel, 1453](bilder/3d-szene.jpg) | ![Verluste in der Schlacht von Ridaniya](bilder/infografik.jpg) |
+| ![Battle of Mohács, 1526](bilder/schlacht.jpg) | ![Siege of Constantinople, 1453](bilder/3d-szene.jpg) | ![Losses in the Battle of Ridaniya](bilder/infografik.jpg) |
 
-## Bauwerke und Schlachten in 3D
+## Buildings and battles in 3D
 
 | | |
 |---|---|
-| ![Topkapı-Palast, Istanbul 1557](bilder/topkapi.jpg) | ![Süleymaniye-Moschee, Istanbul 1557](bilder/sueleymaniye.jpg) |
-| ![Hagia Sophia](bilder/hagia-sophia.jpg) | ![Selimiye-Moschee, Edirne](bilder/selimiye.jpg) |
-| ![Osmanische Militärkapelle, 3D-Figuren](bilder/mehter.jpg) | ![Janitscharen vor den Mauern Konstantinopels, 1453](bilder/janitscharen.jpg) |
-| ![Belagerung von Konstantinopel, 1453](bilder/belagerung.jpg) | ![Schlacht bei Cannae](bilder/cannae.jpg) |
-| ![Festung Rumeli Hisarı, 1452](bilder/rumeli-hisari.jpg) | ![Osmanische Schiffe auf dem Landweg, 1453](bilder/schiffe.jpg) |
-| ![Das Goldene Horn mit der Sperrkette, 1453](bilder/goldenes-horn.jpg) | |
+| ![Topkapı Palace, Istanbul 1557](bilder/topkapi.jpg) | ![Süleymaniye Mosque, Istanbul 1557](bilder/sueleymaniye.jpg) |
+| ![Hagia Sophia](bilder/hagia-sophia.jpg) | ![Selimiye Mosque, Edirne](bilder/selimiye.jpg) |
+| ![Ottoman military band, 3D figures](bilder/mehter.jpg) | ![Janissaries at the walls of Constantinople, 1453](bilder/janitscharen.jpg) |
+| ![Siege of Constantinople, 1453](bilder/belagerung.jpg) | ![Battle of Cannae](bilder/cannae.jpg) |
+| ![Rumeli Hisarı fortress, 1452](bilder/rumeli-hisari.jpg) | ![Ottoman ships hauled overland, 1453](bilder/schiffe.jpg) |
+| ![The Golden Horn with its chain, 1453](bilder/goldenes-horn.jpg) | |
 
-## Technik
+## Technologies
 
-Python (NumPy, SciPy, Pillow), Blender, FFmpeg, Google Cloud Text-to-Speech, Whisper zur Tonprüfung.
+Python (NumPy, SciPy, Pillow), Blender, FFmpeg, Google Cloud Text-to-Speech, Whisper for checking the audio.
 
-Grenzen und Truppenaufstellungen sind vereinfacht und näherungsweise dargestellt.
+Borders and troop positions are simplified and approximate.
 
-## Entwicklung
+## Development
 
-Entwickelt mit Unterstützung von KI.
+Developed with AI assistance.
