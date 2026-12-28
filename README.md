@@ -34,7 +34,10 @@ flowchart LR
 |---|---|
 | ![Topkapı-Palast, Istanbul 1557](bilder/topkapi.jpg) | ![Süleymaniye-Moschee, Istanbul 1557](bilder/sueleymaniye.jpg) |
 | ![Hagia Sophia](bilder/hagia-sophia.jpg) | ![Selimiye-Moschee, Edirne](bilder/selimiye.jpg) |
+| ![Osmanische Militärkapelle, 3D-Figuren](bilder/mehter.jpg) | ![Janitscharen vor den Mauern Konstantinopels, 1453](bilder/janitscharen.jpg) |
 | ![Belagerung von Konstantinopel, 1453](bilder/belagerung.jpg) | ![Schlacht bei Cannae](bilder/cannae.jpg) |
+| ![Festung Rumeli Hisarı, 1452](bilder/rumeli-hisari.jpg) | ![Osmanische Schiffe auf dem Landweg, 1453](bilder/schiffe.jpg) |
+| ![Das Goldene Horn mit der Sperrkette, 1453](bilder/goldenes-horn.jpg) | |
 
 ## Technik
 
